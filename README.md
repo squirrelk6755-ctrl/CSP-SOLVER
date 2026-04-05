@@ -15,3 +15,6 @@ HTML, CSS, JavaScript
 ## ▶️ Run
 Open `index.html` in your browser
 
+## live
+ https://squirrelk6755-ctrl.github.io/CSP-SOLVER/
+ 
